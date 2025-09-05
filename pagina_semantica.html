@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+   <meta charset="UTF-8">
+   <title>Mi Sitio</title>
+   <style>
+      body { 
+         font-family: system-ui, sans-serif; 
+         max-width: 900px;
+         margin: 2rem auto; 
+         line-height: 1.5; 
+      }
+      header, menu, main, aside, article, footer, section{ 
+         padding: 12px; 
+         border: 1px solid #ddd; 
+         margin-bottom: 12px; 
+      }
+      nav a { margin-right: 8px; }
+      .label { font-weight: bold; color: rgb(216, 90, 140); }
+      blockquote { font-style: italic; }
+      .date { color: #666; }
+   </style>
+   </head>
+   <body>
+      
+   <header class="header">
+      <h1>Mi Blog Personal</h1>
+      <nav class="menu">
+      <a href="#">Inicio</a>
+      <a href="#">Artículos</a>
+      <a href="#">Contacto</a>
+      </nav>
+   </header>
+
+   <main class="content">
+   <article class="post">
+      <div class="post-title"><h2>Novedades de HTML5</h2></div>
+      <div class="date"><time datetime="2024-12-20">20/12/2024</time> </div>
+      <p>HTML5 trae nuevas etiquetas <em>muy interesantes</em> para mejorar la web.</p>
+      <blockquote> 
+      a uniquely portable magic - <cite> Stephen King </cite>
+      </blockquote>
+      <p>La <span class="label">URL</span>: <a href="https://www.example.com">https://www.example.com </a></p>
+      <p>Visita a la <abbr title="World Health
+      Organization">WHO</abbr> para más información.</p>
+   </article>
+   </main>
+
+
+   <aside class="sidebar">
+      <section>
+      <h3 class="label">Acerca de</h3>
+      <p>Desarrollador web y escritor ocasional.</p>
+      </section>
+      <section>
+      <h3 class="label"> Contacto</h3>
+      <address class="box">
+         <p>Email: <span class="label">contacto@ejemplo.com</span></p>
+      </address>
+      </section>
+   </aside>
+
+   <footer class="footer">
+      <div>© 2025 Mi Sitio</div>
+      <div>Hecho con <em>café</em> y paciencia.</div>
+   </footer>
+   
+   </body>
+</html>
